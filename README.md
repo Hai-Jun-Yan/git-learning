@@ -17,3 +17,5 @@
 - P6: 【冲突】当平行宇宙相撞（进阶）
   - 痛点 ：你和同事改了同一个文件的同一行，Git 懵了，怎么办？
   - 内容 ：手动解决代码冲突 (Merge Conflict) 的正确姿势。
+
+  This is a git learning project.
